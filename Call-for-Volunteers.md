@@ -16,5 +16,5 @@ Read more about our project [here](https://github.com/ncopenpass/CampaignFinance
 
 It’s an exciting time to get involved and we’d love to have you! **Please attend our next regular [Meetup](https://www.meetup.com/Triangle-Code-for-America/events/281079045/?isFirstPublish=true) on Tuesday, October 5, at 6 p.m. for an intro session and breakout groups to get rolling**. If you would like to be added to our listserve and Slack, please email project facilitator Jeremy Borden at [borden.jeremy@gmail.com](mailto:borden.jeremy@gmail.com).
 
-**TLDR/Social Media**: PLEASE SHARE this volunteer opportunity! 
-The Open Raleigh Brigade is pushing toward launching a new application that will help all North Carolina citizens and we need your skills and help on front/back end, #data, #marketing #NodeJS #PostGresSQL. See more here.  
+**TLDR/Social Media:** PLEASE SHARE this volunteer opportunity! 
+The Open Raleigh Brigade is pushing toward launching a new application that will help all North Carolina citizens and we need your skills and help on front/back end, #data, #marketing #NodeJS #PostGresSQL. See more [here](https://github.com/ncopenpass/CampaignFinance/wiki/Call-for-Volunteers).  
